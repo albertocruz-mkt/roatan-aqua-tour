@@ -1,0 +1,509 @@
+﻿?<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO: title & description swap EN/ES via script.js -->
+  <title data-en="Roatan Aqua Tours | Roatan Tours, Snorkeling, Shore Excursions & Car Rental"
+         data-es="Roatan Aqua Tours | Tours en Roatán, Snorkel, Excursiones para Cruceros y Renta de Carros">Roatan Aqua Tours | Roatan Tours, Snorkeling, Shore Excursions &amp; Car Rental</title>
+  <meta name="description"
+        content="Things to do in Roatan: Roatan snorkeling, island tours, Roatan shore excursions with cruise port pickup, water sports and Roatan car rental. Local guides, clear per-person prices. Book on WhatsApp."
+        data-en-content="Things to do in Roatan: Roatan snorkeling, island tours, Roatan shore excursions with cruise port pickup, water sports and Roatan car rental. Local guides, clear per-person prices. Book on WhatsApp."
+        data-es-content="Qué hacer en Roatán: snorkel, tours de isla, excursiones para cruceros con recogida en el puerto, deportes acuáticos y renta de carros. Guías locales, precios claros por persona. Reserva por WhatsApp.">
+
+  <link rel="icon" type="image/png" href="img/logo.png">
+
+  <!-- Google Fonts: Poppins (headings) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ 1. FIXED HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <img src="img/logo.png" class="brand-logo"
+             alt="Roatan Aqua Tours logo"
+             data-en-alt="Roatan Aqua Tours logo"
+             data-es-alt="Logo de Roatan Aqua Tours">
+        <span class="brand-name">Roatan Aqua Tours</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <a href="#water-sports" class="nav-link" data-en="Water Sports" data-es="Deportes Acuáticos">Water Sports</a>
+        <a href="#cars" class="nav-link" data-en="Car Rentals" data-es="Renta de Carros">Car Rentals</a>
+        <a href="#gallery" class="nav-link" data-en="Gallery" data-es="Galería">Gallery</a>
+        <a href="#faq" class="nav-link" data-en="FAQ" data-es="Preguntas">FAQ</a>
+        <a href="#contact" class="nav-link" data-en="Contact" data-es="Contacto">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language / Idioma">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+        </div>
+        <a class="btn btn-whatsapp btn-sm header-book" data-wa="generic"
+           href="https://wa.me/50499912257?text=Hi!%20I'd%20like%20to%20book%20with%20Roatan%20Aqua%20Tours."
+           target="_blank" rel="noopener">
+          <span data-en="Book" data-es="Reservar">Book</span>
+        </a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false"
+                aria-controls="main-nav"
+                aria-label="Open menu"
+                data-en-aria="Open menu" data-es-aria="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ 2. HERO ============ -->
+    <section class="hero" id="home" data-bg="#FFFDF7">
+      <video class="hero-bg" id="hero-video" autoplay muted loop playsinline preload="auto"
+             poster="img/hero.jpg" aria-hidden="true">
+        <source src="video/video_de_una_playa_va_pasandu.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="hero-badge" data-en="Roatán, Bay Islands, Honduras" data-es="Roatán, Islas de la Bahía, Honduras">Roatán, Bay Islands, Honduras</p>
+        <h1 data-en="The Authentic Island Experience!" data-es="¡La Auténtica Experiencia Isleña!">The Authentic Island Experience!</h1>
+        <p class="hero-sub"
+           data-en="Snorkeling, island tours, water sports and car rentals in Roatán. Local guides, clear prices, zero hassle."
+           data-es="Snorkel, tours de isla, deportes acuáticos y renta de carros en Roatán. Guías locales, precios claros, sin complicaciones.">Snorkeling, island tours, water sports and car rentals in Roatán. Local guides, clear prices, zero hassle.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-whatsapp btn-lg" data-wa="generic"
+             href="https://wa.me/50499912257?text=Hi!%20I'd%20like%20to%20book%20with%20Roatan%20Aqua%20Tours."
+             target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.5 14.2c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-2.9-1.3-4.8-4.2-5-4.4-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.1.1.3 0 .5-.1.2-.2.3-.3.5l-.5.5c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.3.7-.2.3.1 1.8.8 2.1 1 .3.2.5.3.6.4.1.2.1.7-.1 1.2z"/></svg>
+            <span data-en="Book on WhatsApp" data-es="Reserva por WhatsApp">Book on WhatsApp</span>
+          </a>
+          <a class="btn btn-call btn-lg" href="tel:+50499912257">
+            <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+            <span data-en="Call Us" data-es="Llámanos">Call Us</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. TRUST BAR ============ -->
+    <section class="trust-bar" aria-label="Trust" data-bg="#FFFDF7">
+      <div class="container trust-grid">
+        <div class="trust-item reveal">
+          <span class="trust-icon" aria-hidden="true">💵</span>
+          <p data-en="Per-person prices, no surprises" data-es="Precios por persona, sin sorpresas">Per-person prices, no surprises</p>
+        </div>
+        <div class="trust-item reveal">
+          <span class="trust-icon" aria-hidden="true">🤿</span>
+          <p data-en="100% local guides" data-es="Guías 100% locales">100% local guides</p>
+        </div>
+        <div class="trust-item reveal">
+          <span class="trust-icon" aria-hidden="true">🚤</span>
+          <p data-en="Private tours available" data-es="Tours privados disponibles">Private tours available</p>
+        </div>
+        <div class="trust-item reveal">
+          <span class="trust-icon" aria-hidden="true">🛳️</span>
+          <p data-en="Cruise port &amp; hotel pickup" data-es="Recogida en puerto de cruceros y hoteles">Cruise port &amp; hotel pickup</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ 5. WATER SPORTS STRIP ============ -->
+    <section class="water-sports" id="water-sports">
+      <img src="img/water-sports.jpg" class="strip-bg" loading="lazy"
+           alt="Jet ski, kayak and paddleboard in Roatán"
+           data-en-alt="Jet ski, kayak and paddleboard in Roatán"
+           data-es-alt="Jet ski, kayak y paddleboard en Roatán">
+      <div class="strip-overlay"></div>
+      <div class="container strip-content reveal">
+        <h2 data-en="Water Sports" data-es="Deportes Acuáticos">Water Sports</h2>
+        <p class="strip-tags" data-en="Jet ski · Kayak · Paddleboard" data-es="Jet ski · Kayak · Paddleboard">Jet ski · Kayak · Paddleboard</p>
+        <p data-en="Adrenaline on the crystal-clear Caribbean. Availability changes daily — ask us and we'll set it up for you."
+           data-es="Adrenalina sobre el Caribe cristalino. La disponibilidad cambia a diario — consúltanos y lo organizamos para ti.">Adrenaline on the crystal-clear Caribbean. Availability changes daily — ask us and we'll set it up for you.</p>
+        <a class="btn btn-sun btn-lg" data-wa="watersports"
+           href="https://wa.me/50499912257?text=Hi!%20I'd%20like%20to%20ask%20about%20water%20sports%20availability%20(jet%20ski%2C%20kayak%2C%20paddleboard)."
+           target="_blank" rel="noopener">
+          <span data-en="Ask for Availability" data-es="Consulta Disponibilidad">Ask for Availability</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ 6. CAR RENTALS ============ -->
+    <section class="section section-alt" id="cars" data-bg="#FFF6E0">
+      <div class="container">
+        <h2 class="section-title reveal" data-en="Car Rentals" data-es="Renta de Carros">Car Rentals</h2>
+        <p class="section-sub reveal"
+           data-en="Explore Roatán at your own pace. No agency lines, no endless paperwork — tell us where you are and we deliver the car anywhere on the island."
+           data-es="Explora Roatán a tu propio ritmo. Sin filas de agencia ni papeleo eterno — dinos dónde estás y entregamos el carro en cualquier punto de la isla.">Explore Roatán at your own pace. No agency lines, no endless paperwork — tell us where you are and we deliver the car anywhere on the island.</p>
+
+        <div class="card-grid">
+          <article class="card reveal">
+            <div class="card-media placeholder" role="img"
+                 aria-label="Photo coming soon: car-economy.jpg"
+                 data-en-aria="Photo coming soon: car-economy.jpg"
+                 data-es-aria="Foto pendiente: car-economy.jpg">
+              <span class="placeholder-icon" aria-hidden="true">📷</span>
+              <span class="placeholder-text" data-en="Photo coming soon: car-economy.jpg" data-es="Foto pendiente: car-economy.jpg">Photo coming soon: car-economy.jpg</span>
+            </div>
+            <div class="card-body">
+              <h4 data-en="Economy Car" data-es="Carro Económico">Economy Car</h4>
+              <p class="card-text"
+                 data-en="Agile and fuel-friendly — perfect for couples and easy island driving."
+                 data-es="Ágil y rendidor de combustible — perfecto para parejas y para recorrer la isla con facilidad.">Agile and fuel-friendly — perfect for couples and easy island driving.</p>
+              <a class="btn btn-whatsapp btn-block" data-wa="car-economy"
+                 href="https://wa.me/50499912257?text=Hi!%20I'd%20like%20a%20quote%20for%20an%20economy%20car%20rental."
+                 target="_blank" rel="noopener">
+                <span data-en="Get a Quote on WhatsApp" data-es="Cotizar por WhatsApp">Get a Quote on WhatsApp</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-media">
+              <img src="img/car-suv.jpg" loading="lazy"
+                   alt="SUV rental in Roatán"
+                   data-en-alt="SUV rental in Roatán"
+                   data-es-alt="Renta de SUV en Roatán">
+            </div>
+            <div class="card-body">
+              <h4 data-en="SUV" data-es="SUV">SUV</h4>
+              <p class="card-text"
+                 data-en="Space and comfort for the whole family, ready for every road on the island."
+                 data-es="Espacio y comodidad para toda la familia, listo para todos los caminos de la isla.">Space and comfort for the whole family, ready for every road on the island.</p>
+              <a class="btn btn-whatsapp btn-block" data-wa="car-suv"
+                 href="https://wa.me/50499912257?text=Hi!%20I'd%20like%20a%20quote%20for%20an%20SUV%20rental."
+                 target="_blank" rel="noopener">
+                <span data-en="Get a Quote on WhatsApp" data-es="Cotizar por WhatsApp">Get a Quote on WhatsApp</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-media">
+              <img src="img/car-van.jpg" loading="lazy"
+                   alt="Group van rental in Roatán"
+                   data-en-alt="Group van rental in Roatán"
+                   data-es-alt="Renta de van para grupos en Roatán">
+            </div>
+            <div class="card-body">
+              <h4 data-en="Group Van" data-es="Van para Grupos">Group Van</h4>
+              <p class="card-text"
+                 data-en="Room for the whole crew and the beach gear. Ideal for groups and big families."
+                 data-es="Espacio para todo el grupo y el equipo de playa. Ideal para grupos y familias grandes.">Room for the whole crew and the beach gear. Ideal for groups and big families.</p>
+              <a class="btn btn-whatsapp btn-block" data-wa="car-van"
+                 href="https://wa.me/50499912257?text=Hi!%20I'd%20like%20a%20quote%20for%20a%20group%20van%20rental."
+                 target="_blank" rel="noopener">
+                <span data-en="Get a Quote on WhatsApp" data-es="Cotizar por WhatsApp">Get a Quote on WhatsApp</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <ul class="benefits reveal">
+          <li data-en="Delivery wherever you are on the island" data-es="Entrega donde estés en la isla">Delivery wherever you are on the island</li>
+          <li data-en="Direct, personal attention — you talk with the owners" data-es="Atención directa y personalizada — hablas con los dueños">Direct, personal attention — you talk with the owners</li>
+          <li data-en="No lines, no big-agency paperwork" data-es="Sin filas ni papeleo de agencia grande">No lines, no big-agency paperwork</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 7. WHY CHOOSE US ============ -->
+    <section class="section" id="why-us" data-bg="#EAF1FA">
+      <div class="container">
+        <h2 class="section-title reveal" data-en="Why Choose Roatan Aqua Tours?" data-es="¿Por Qué Elegir Roatan Aqua Tours?">Why Choose Roatan Aqua Tours?</h2>
+        <div class="why-grid">
+          <div class="why-item reveal">
+            <span class="why-icon" aria-hidden="true">🏷️</span>
+            <h4 data-en="Transparent, published prices" data-es="Precios publicados y transparentes">Transparent, published prices</h4>
+            <p data-en="What you see is what you pay. All tour prices are per person, in USD."
+               data-es="Lo que ves es lo que pagas. Todos los precios de los tours son por persona, en USD.">What you see is what you pay. All tour prices are per person, in USD.</p>
+          </div>
+          <div class="why-item reveal">
+            <span class="why-icon" aria-hidden="true">🪸</span>
+            <h4 data-en="Local guides who know every reef" data-es="Guías locales que conocen cada arrecife">Local guides who know every reef</h4>
+            <p data-en="Born and raised on the island — we'll take you to the spots only locals know."
+               data-es="Nacidos y criados en la isla — te llevamos a los lugares que solo los locales conocen.">Born and raised on the island — we'll take you to the spots only locals know.</p>
+          </div>
+          <div class="why-item reveal">
+            <span class="why-icon" aria-hidden="true">🤝</span>
+            <h4 data-en="Direct deal with the owners" data-es="Trato directo con los dueños">Direct deal with the owners</h4>
+            <p data-en="You talk directly with us — no middlemen, no runaround."
+               data-es="Hablas directamente con nosotros — sin intermediarios ni vueltas.">You talk directly with us — no middlemen, no runaround.</p>
+          </div>
+          <div class="why-item reveal">
+            <span class="why-icon" aria-hidden="true">⏰</span>
+            <h4 data-en="Flexible schedules for cruisers" data-es="Horarios flexibles para cruceristas">Flexible schedules for cruisers</h4>
+            <p data-en="We adjust pickup times to your ship's arrival at Mahogany Bay or Port of Roatan."
+               data-es="Ajustamos los horarios a la llegada de tu barco a Mahogany Bay o Port of Roatan.">We adjust pickup times to your ship's arrival at Mahogany Bay or Port of Roatan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. HOW IT WORKS ============ -->
+    <section class="section section-ocean" id="how-it-works">
+      <div class="container">
+        <h2 class="section-title light reveal" data-en="How It Works" data-es="Cómo Funciona">How It Works</h2>
+        <div class="steps">
+          <div class="step reveal">
+            <span class="step-number">1</span>
+            <h4 data-en="Write us on WhatsApp" data-es="Escríbenos por WhatsApp">Write us on WhatsApp</h4>
+            <p data-en="Tell us your date, your ship or hotel, and what you'd love to do."
+               data-es="Cuéntanos tu fecha, tu barco u hotel, y qué te gustaría hacer.">Tell us your date, your ship or hotel, and what you'd love to do.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step-number">2</span>
+            <h4 data-en="We confirm time &amp; pickup" data-es="Confirmamos hora y punto de encuentro">We confirm time &amp; pickup</h4>
+            <p data-en="Same-day confirmation. We pick you up at the cruise port or your hotel."
+               data-es="Confirmación el mismo día. Te recogemos en el puerto de cruceros o en tu hotel.">Same-day confirmation. We pick you up at the cruise port or your hotel.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step-number">3</span>
+            <h4 data-en="Enjoy Roatán!" data-es="¡Disfruta Roatán!">Enjoy Roatán!</h4>
+            <p data-en="Live the authentic island experience with local guides."
+               data-es="Vive la auténtica experiencia isleña con guías locales.">Live the authentic island experience with local guides.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 9. GALLERY ============ -->
+    <section class="section" id="gallery" data-bg="#F2FAF5">
+      <div class="container">
+        <h2 class="section-title reveal" data-en="Island Moments" data-es="Momentos de la Isla">Island Moments</h2>
+        <p class="section-sub reveal"
+           data-en="A taste of what awaits you in Roatán."
+           data-es="Una muestra de lo que te espera en Roatán.">A taste of what awaits you in Roatán.</p>
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal">
+            <img src="img/hero.jpg" loading="lazy"
+                 alt="Turquoise Caribbean sea in Roatán"
+                 data-en-alt="Turquoise Caribbean sea in Roatán"
+                 data-es-alt="Mar Caribe turquesa en Roatán">
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="img/tour-snorkel.jpg" loading="lazy"
+                 alt="Snorkeling over the coral reef in Roatán"
+                 data-en-alt="Snorkeling over the coral reef in Roatán"
+                 data-es-alt="Snorkel sobre el arrecife de coral de Roatán">
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="img/tour-island.jpg" loading="lazy"
+                 alt="Island tour around Roatán"
+                 data-en-alt="Island tour around Roatán"
+                 data-es-alt="Tour alrededor de la isla de Roatán">
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="img/beach-west-bay.jpg" loading="lazy"
+                 alt="White sand and clear water at West Bay Beach"
+                 data-en-alt="White sand and clear water at West Bay Beach"
+                 data-es-alt="Arena blanca y agua cristalina en la playa West Bay">
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="img/tour-glass-bottom.jpg" loading="lazy"
+                 alt="Glass bottom boat over the reef"
+                 data-en-alt="Glass bottom boat over the reef"
+                 data-es-alt="Barco de fondo de vidrio sobre el arrecife">
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="img/wildlife.jpg" loading="lazy"
+                 alt="Monkey and sloth encounter in Roatán"
+                 data-en-alt="Monkey and sloth encounter in Roatán"
+                 data-es-alt="Encuentro con monos y perezosos en Roatán">
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="img/water-sports.jpg" loading="lazy"
+                 alt="Water sports on the Caribbean sea"
+                 data-en-alt="Water sports on the Caribbean sea"
+                 data-es-alt="Deportes acuáticos en el mar Caribe">
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="img/tour-boat.jpg" loading="lazy"
+                 alt="Private boat tour in Roatán"
+                 data-en-alt="Private boat tour in Roatán"
+                 data-es-alt="Tour privado en bote en Roatán">
+          </figure>
+          <!-- Placeholders for future photos -->
+          <figure class="gallery-item placeholder reveal" role="img"
+                  aria-label="Photo coming soon: galeria-1.jpg"
+                  data-en-aria="Photo coming soon: galeria-1.jpg"
+                  data-es-aria="Foto pendiente: galeria-1.jpg">
+            <span class="placeholder-icon" aria-hidden="true">📷</span>
+            <span class="placeholder-text" data-en="Photo coming soon: galeria-1.jpg" data-es="Foto pendiente: galeria-1.jpg">Photo coming soon: galeria-1.jpg</span>
+          </figure>
+          <figure class="gallery-item placeholder reveal" role="img"
+                  aria-label="Photo coming soon: galeria-2.jpg"
+                  data-en-aria="Photo coming soon: galeria-2.jpg"
+                  data-es-aria="Foto pendiente: galeria-2.jpg">
+            <span class="placeholder-icon" aria-hidden="true">📷</span>
+            <span class="placeholder-text" data-en="Photo coming soon: galeria-2.jpg" data-es="Foto pendiente: galeria-2.jpg">Photo coming soon: galeria-2.jpg</span>
+          </figure>
+          <figure class="gallery-item placeholder reveal" role="img"
+                  aria-label="Photo coming soon: galeria-3.jpg"
+                  data-en-aria="Photo coming soon: galeria-3.jpg"
+                  data-es-aria="Foto pendiente: galeria-3.jpg">
+            <span class="placeholder-icon" aria-hidden="true">📷</span>
+            <span class="placeholder-text" data-en="Photo coming soon: galeria-3.jpg" data-es="Foto pendiente: galeria-3.jpg">Photo coming soon: galeria-3.jpg</span>
+          </figure>
+          <figure class="gallery-item placeholder reveal" role="img"
+                  aria-label="Photo coming soon: galeria-4.jpg"
+                  data-en-aria="Photo coming soon: galeria-4.jpg"
+                  data-es-aria="Foto pendiente: galeria-4.jpg">
+            <span class="placeholder-icon" aria-hidden="true">📷</span>
+            <span class="placeholder-text" data-en="Photo coming soon: galeria-4.jpg" data-es="Foto pendiente: galeria-4.jpg">Photo coming soon: galeria-4.jpg</span>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 10. FAQ ============ -->
+    <section class="section section-alt" id="faq" data-bg="#F0F5FC">
+      <div class="container container-narrow">
+        <h2 class="section-title reveal" data-en="Frequently Asked Questions" data-es="Preguntas Frecuentes">Frequently Asked Questions</h2>
+
+        <div class="faq-list">
+          <div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-en="How do I book?" data-es="¿Cómo reservo?">How do I book?</span>
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p data-en="Just write us on WhatsApp or call (504) 9991-2257. Tell us your date and group size, and we confirm the same day."
+                 data-es="Escríbenos por WhatsApp o llama al (504) 9991-2257. Dinos tu fecha y el tamaño del grupo, y confirmamos el mismo día.">Just write us on WhatsApp or call (504) 9991-2257. Tell us your date and group size, and we confirm the same day.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-en="Where do the tours start?" data-es="¿De dónde salen los tours?">Where do the tours start?</span>
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p data-en="We pick you up where you are: at both cruise ports (Mahogany Bay and Port of Roatan) and at hotels across the island."
+                 data-es="Te recogemos donde estés: en ambos puertos de crucero (Mahogany Bay y Port of Roatan) y en hoteles de toda la isla.">We pick you up where you are: at both cruise ports (Mahogany Bay and Port of Roatan) and at hotels across the island.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-en="What's included in the snorkeling tour?" data-es="¿Qué incluye el tour de snorkel?">What's included in the snorkeling tour?</span>
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p data-en="A local guide and all snorkel gear are included — you just bring your swimsuit and sunscreen."
+                 data-es="Incluye guía local y todo el equipo de snorkel — tú solo trae traje de baño y protector solar.">A local guide and all snorkel gear are included — you just bring your swimsuit and sunscreen.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-en="Can I combine tours in one day?" data-es="¿Puedo combinar tours en un día?">Can I combine tours in one day?</span>
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p data-en="Yes! We build custom packages — for example, snorkeling in the morning plus West Bay Beach in the afternoon."
+                 data-es="¡Sí! Armamos paquetes a tu medida — por ejemplo, snorkel en la mañana más playa West Bay en la tarde.">Yes! We build custom packages — for example, snorkeling in the morning plus West Bay Beach in the afternoon.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-en="Do you rent cars by the day?" data-es="¿Rentan carros por día?">Do you rent cars by the day?</span>
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p data-en="Yes. Tell us your dates and the vehicle you need on WhatsApp, and we'll send you a quote."
+                 data-es="Sí. Dinos tus fechas y el vehículo que necesitas por WhatsApp y te enviamos la cotización.">Yes. Tell us your dates and the vehicle you need on WhatsApp, and we'll send you a quote.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-en="Do you adjust to my cruise ship's schedule?" data-es="¿Se ajustan al horario de mi crucero?">Do you adjust to my cruise ship's schedule?</span>
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p data-en="Absolutely. We work around your ship's arrival and departure times, so you're always back on board with time to spare."
+                 data-es="Por supuesto. Nos ajustamos a los horarios de llegada y salida de tu barco, para que siempre regreses a bordo con tiempo de sobra.">Absolutely. We work around your ship's arrival and departure times, so you're always back on board with time to spare.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 11. FINAL CTA ============ -->
+    <section class="final-cta" id="book">
+      <div class="container final-cta-inner reveal">
+        <h2 data-en="Your island adventure is one message away." data-es="Tu aventura en la isla está a un mensaje de distancia.">Your island adventure is one message away.</h2>
+        <p data-en="Write to us now — we answer fast and confirm the same day."
+           data-es="Escríbenos ahora — respondemos rápido y confirmamos el mismo día.">Write to us now — we answer fast and confirm the same day.</p>
+        <div class="hero-buttons center">
+          <a class="btn btn-whatsapp btn-lg" data-wa="generic"
+             href="https://wa.me/50499912257?text=Hi!%20I'd%20like%20to%20book%20with%20Roatan%20Aqua%20Tours."
+             target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.5 14.2c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-2.9-1.3-4.8-4.2-5-4.4-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.1.1.3 0 .5-.1.2-.2.3-.3.5l-.5.5c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.3.7-.2.3.1 1.8.8 2.1 1 .3.2.5.3.6.4.1.2.1.7-.1 1.2z"/></svg>
+            <span data-en="Book on WhatsApp" data-es="Reserva por WhatsApp">Book on WhatsApp</span>
+          </a>
+          <a class="btn btn-outline-light btn-lg" href="tel:+50499912257">
+            <span data-en="Call (504) 9991-2257" data-es="Llama al (504) 9991-2257">Call (504) 9991-2257</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 12. FOOTER ============ -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="img/logo.png" class="footer-logo" loading="lazy"
+             alt="Roatan Aqua Tours logo"
+             data-en-alt="Roatan Aqua Tours logo"
+             data-es-alt="Logo de Roatan Aqua Tours">
+        <p class="footer-slogan" data-en="The Authentic Island Experience!" data-es="¡La Auténtica Experiencia Isleña!">The Authentic Island Experience!</p>
+        <p data-en="Roatán, Bay Islands, Honduras" data-es="Roatán, Islas de la Bahía, Honduras">Roatán, Bay Islands, Honduras</p>
+      </div>
+      <div class="footer-contact">
+        <h4 data-en="Contact" data-es="Contacto">Contact</h4>
+        <p><a href="tel:+50499912257">(504) 9991-2257</a> · <a href="tel:+50497517820">(504) 9751-7820</a></p>
+        <p><a href="mailto:emslyhyde@gmail.com">emslyhyde@gmail.com</a></p>
+        <a class="btn btn-whatsapp btn-sm" data-wa="generic"
+           href="https://wa.me/50499912257?text=Hi!%20I'd%20like%20to%20book%20with%20Roatan%20Aqua%20Tours."
+           target="_blank" rel="noopener">
+          <span data-en="Chat on WhatsApp" data-es="Chatea por WhatsApp">Chat on WhatsApp</span>
+        </a>
+      </div>
+      <div class="footer-nav">
+        <h4 data-en="Explore" data-es="Explora">Explore</h4>
+        <a href="#water-sports" class="nav-link" data-en="Water Sports" data-es="Deportes Acuáticos">Water Sports</a>
+        <a href="#cars" class="nav-link" data-en="Car Rentals" data-es="Renta de Carros">Car Rentals</a>
+        <a href="#faq" class="nav-link" data-en="FAQ" data-es="Preguntas">FAQ</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© <span id="year">2026</span> Roatan Aqua Tours — <span data-en="All rights reserved." data-es="Todos los derechos reservados.">All rights reserved.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button (always visible) -->
+  <a class="wa-float" data-wa="generic"
+     href="https://wa.me/50499912257?text=Hi!%20I'd%20like%20to%20book%20with%20Roatan%20Aqua%20Tours."
+     target="_blank" rel="noopener"
+     aria-label="Chat with us on WhatsApp"
+     data-en-aria="Chat with us on WhatsApp" data-es-aria="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.5 14.2c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-2.9-1.3-4.8-4.2-5-4.4-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.1.1.3 0 .5-.1.2-.2.3-.3.5l-.5.5c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.3.7-.2.3.1 1.8.8 2.1 1 .3.2.5.3.6.4.1.2.1.7-.1 1.2z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
